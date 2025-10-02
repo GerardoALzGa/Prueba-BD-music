@@ -1,0 +1,52 @@
+[
+  {
+    "titulo": "Baby come back",
+    "artista": "Player",
+    "anio": 1977,
+    "duración": 257,
+    "premios": [
+      "#Billboard Hot 100, E.U. y Canadá"
+    ],
+    "género": "Soft rock"
+  },
+  {
+    "titulo": "Dulce veneno",
+    "artista": "Dragon Fly",
+    "anio": 2008,
+    "duración": 193,
+    "premios": [
+      "1-al esfuerzo desinteresado y al compromiso constante"
+    ],
+    "género": "Folk Metal"
+  },
+  {
+    "titulo": "Como un Pájaro",
+    "artista": "Silvana Estrada",
+    "anio": 2025,
+    "duración": 180,
+    "premios": [
+      "N/A"
+    ],
+    "género": "Folk Metal"
+  },
+  {
+    "titulo": "if you know what i mean",
+    "artista": "Nadia Dorofeva - Monatik",
+    "anio": 2025,
+    "duración": 202,
+    "premios": [
+      "N/A"
+    ],
+    "género": "Pop"
+  },
+  {
+    "titulo": "Feel Young",
+    "artista": "Highway Gloom",
+    "anio": 2025,
+    "duración": 125,
+    "premios": [
+      "N/A"
+    ],
+    "género": "Alternative"
+  }
+]
